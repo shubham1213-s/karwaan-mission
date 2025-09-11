@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 
-const NUM_SLIDES = 40; // Number of slides
+const NUM_SLIDES = 41; // Number of slides
 
 const PdfSlideshow = () => {
   const [current, setCurrent] = useState(0);
